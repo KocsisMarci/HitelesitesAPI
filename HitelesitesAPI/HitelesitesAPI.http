@@ -1,0 +1,6 @@
+@HitelesitesAPI_HostAddress = http://localhost:5259
+
+GET {{HitelesitesAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
